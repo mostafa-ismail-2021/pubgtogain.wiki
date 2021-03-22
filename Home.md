@@ -1,0 +1,2 @@
+The project is used in managing PUBG competitions. from registering for players, dividing them, determining at what time each group will play, reporting the hackers and recording advertisements to display on the site. Languages used in the project are angular , express and mongoose.
+The project Uploaded in AWS with Integrated Approach
